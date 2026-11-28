@@ -1,5 +1,5 @@
 // رابط Google Apps Script (Web app) الذي يحفظ البيانات في جوجل شيت
-const SCRIPT_URL = "";
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwN5AlK6gSg4QXlGReF4VJej5dMusSoFaqEpsG-jBoVZpkKyFqOXw2aekthq4P_C7Um/exec";
 
 const R = [
   {k:"ex", t:"ممتاز"}, {k:"vg", t:"جيد جداً"}, {k:"hs", t:"تردد"}, {k:"re", t:"إعادة"}
